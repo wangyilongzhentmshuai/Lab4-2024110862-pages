@@ -1,0 +1,8 @@
+site_name: 王艺龙的个人主页
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 科研经历: research.md
+  - 项目经历: projects.md
+  - 获奖情况: awards.md
